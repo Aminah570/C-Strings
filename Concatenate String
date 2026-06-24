@@ -1,0 +1,4 @@
+string conCat(string s1, string s2) {
+    string newString= s1+s2;
+    return newString;
+}
